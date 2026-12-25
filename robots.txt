@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://terrell0780.github.io/elitze-site/sitemap.xml
